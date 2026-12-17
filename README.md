@@ -1,7 +1,6 @@
-# Hi, I'm Steven
+# Steven Kristjan Rekand
 
-AI engineer. I build software with agents: an issue gets grilled into a spec, agents build and review it, and a human decides what ships.
-Founder of Thymos OÜ (Estonia). Looking for AI Engineer / Agent Engineer / Applied AI Engineer roles.
+Software engineer. Thymos OÜ - software company.
 
 ## How I work
 
