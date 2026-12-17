@@ -10,7 +10,7 @@ Founder of Thymos OÜ (Estonia). Looking for AI Engineer / Agent Engineer / Appl
 flowchart TB
     subgraph S1[" "]
         direction LR
-        D["<b>1. Define</b><br/>Spec-driven intake"] -.- D1["Idea, then a grill where I answer the questions<br/>GitHub issue<br/>Intake: accept / needs info / reject, risk rating<br/>Spec-writer: testable acceptance criteria"]
+        D["<b>1. Define</b><br/>Spec-driven intake"] -.- D1["Idea, grilled into a GitHub issue<br/>Intake: go or no-go<br/>Spec: what done looks like, as tests"]
     end
     subgraph S2[" "]
         direction LR
