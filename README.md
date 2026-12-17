@@ -64,7 +64,7 @@ Related public repo: [ImSteffi/foundry](https://github.com/ImSteffi/foundry), ea
 - **Problem:** property and venue owners want a tour buyers can walk through in a browser, without hiring a scanning crew.
 - **Built:** web platform where the client uploads phone photos per floor plan point; the platform runs 3D Gaussian splat reconstruction and publishes a shareable tour with floor-to-floor teleports. Second pipeline for homes that are not built yet: floor plan to Blender model to AI room images to World Labs Atlas to splat, with agent teams per room.
 - **Result:** live at [app.tenzo.ee](https://app.tenzo.ee). Landing page main-thread blocking cut from 123 s to 0.4 s and download from 56 MB to 15.5 MB by replacing live splat viewers with video. First floor-plan-only apartment: 7 rooms, 81 images.
-- **Link:** client-facing product, code private
+- **Code:** [ImSteffi/tenzo](https://github.com/ImSteffi/tenzo) (site and splat viewer; the reconstruction platform stays private)
 
 ### Ticket helper with a human in the loop
 - **Problem:** buying theatre tickets across Estonian theatres is slow for a non-technical user.
