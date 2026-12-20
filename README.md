@@ -4,7 +4,7 @@ Software engineer. BMS, PLC and automation.
 
 ## How I work
 
-<img src="how-i-work-v2.svg" alt="How I work: 1. Define, 2. Build, 3. Decide, 4. Learn" width="720">
+<img src="how-i-work-v3.svg" alt="How I work: 1. Define, 2. Build, 3. Decide, 4. Learn" width="720">
 
 ## Projects
 
