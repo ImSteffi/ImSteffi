@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1099.0" viewBox="0 0 900 1099.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#c8c8c8" stroke-width="2"/></pattern></defs>
+<rect width="900" height="1099.0" fill="#ffffff"/>
+<circle cx="39" cy="94.0" r="15" fill="#111111"/>
+<text x="39" y="100.0" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<rect x="68" y="54" width="330" height="80" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="86" y="88" font-size="19" font-weight="700" fill="#111111" text-anchor="start">Define</text>
+<text x="86" y="111" font-size="13.5" font-weight="400" fill="#555555" text-anchor="start">Spec-driven</text>
+<rect x="238" y="68" width="145" height="52" fill="url(#hatch)" stroke="#111111" stroke-width="1.2"/>
+<rect x="252" y="81.0" width="117" height="26" fill="#ffffff"/>
+<text x="310.5" y="99.0" font-size="15" font-weight="700" fill="#111111" text-anchor="middle">A problem</text>
+<line x1="398" y1="94.0" x2="469" y2="94.0" stroke="#111111" stroke-width="1.5" stroke-dasharray="2 4"/>
+<line x1="493" y1="74.0" x2="493" y2="82.0" stroke="#111111" stroke-width="2"/>
+<circle cx="493" cy="72.0" r="3" fill="#111111"/>
+<rect x="475" y="82.0" width="36" height="30" rx="7" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<circle cx="486" cy="95.0" r="3.2" fill="#111111"/>
+<circle cx="500" cy="95.0" r="3.2" fill="#111111"/>
+<line x1="486" y1="105.0" x2="500" y2="105.0" stroke="#111111" stroke-width="2"/>
+<text x="493" y="132.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Agent</text>
+<text x="493" y="149.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">writes it up</text>
+<line x1="517" y1="94.0" x2="661" y2="94.0" stroke="#111111" stroke-width="1.5" stroke-dasharray="2 4"/>
+<circle cx="683" cy="94.0" r="17" fill="#ffffff" stroke="#1a7f37" stroke-width="3"/>
+<circle cx="683" cy="94.0" r="4.5" fill="#1a7f37"/>
+<text x="683" y="132.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">GitHub issue</text>
+<text x="683" y="149.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">the record</text>
+<line x1="683" y1="156.0" x2="683" y2="176.0" stroke="#111111" stroke-width="1.5" stroke-dasharray="2 4"/>
+<line x1="683" y1="186.0" x2="683" y2="194.0" stroke="#111111" stroke-width="2"/>
+<circle cx="683" cy="184.0" r="3" fill="#111111"/>
+<rect x="665" y="194.0" width="36" height="30" rx="7" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<circle cx="676" cy="207.0" r="3.2" fill="#111111"/>
+<circle cx="690" cy="207.0" r="3.2" fill="#111111"/>
+<line x1="676" y1="217.0" x2="690" y2="217.0" stroke="#111111" stroke-width="2"/>
+<text x="683" y="244.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Agent</text>
+<text x="683" y="261.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">plans, defines done</text>
+<line x1="683" y1="268.0" x2="683" y2="286.0" stroke="#111111" stroke-width="1.5" stroke-dasharray="2 4"/>
+<rect x="568.0" y="286.0" width="230" height="96" fill="#ffffff" stroke="#111111" stroke-width="1.2" stroke-dasharray="6 4"/>
+<path d="M589.0,312.0 H613.0 L623.0,322.0 V356.0 H589.0 Z" fill="#fff4b3" stroke="#111111" stroke-width="1.6"/>
+<path d="M613.0,312.0 V322.0 H623.0" fill="none" stroke="#111111" stroke-width="1.6"/>
+<line x1="596.0" y1="329.0" x2="616.0" y2="329.0" stroke="#8a7a2a" stroke-width="1.3"/>
+<line x1="596.0" y1="336.0" x2="616.0" y2="336.0" stroke="#8a7a2a" stroke-width="1.3"/>
+<line x1="596.0" y1="343.0" x2="616.0" y2="343.0" stroke="#8a7a2a" stroke-width="1.3"/>
+<text x="638.0" y="318.0" font-size="15" font-weight="700" fill="#111111" text-anchor="start">Plan + spec</text>
+<text x="638.0" y="340.0" font-size="12.5" font-weight="700" fill="#111111" text-anchor="start">Done = tests + evals</text>
+<text x="638.0" y="358.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="start">written before code</text>
+<line x1="568.0" y1="334.0" x2="320" y2="334.0" stroke="#111111" stroke-width="1.5"/>
+<path d="M331,328.0 L320,334.0 L331,340.0" fill="none" stroke="#111111" stroke-width="1.5"/>
+<rect x="88" y="309.0" width="230" height="50" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="76" y="340.0" font-size="16" font-weight="700" fill="#111111" text-anchor="end">Review</text>
+<rect x="100.0" y="321.0" width="96" height="26" rx="13" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="148" y="339.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Approve</text>
+<rect x="210.0" y="321.0" width="96" height="26" rx="13" fill="#ffffff" stroke="#111111" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="258" y="339.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Change it</text>
+<line x1="158" y1="134" x2="158" y2="307.0" stroke="#111111" stroke-width="1.5"/>
+<path d="M152,298.0 L158,309.0 L164,298.0" fill="none" stroke="#111111" stroke-width="1.5"/>
+<path d="M258,347.0 V440.0 H657" fill="none" stroke="#111111" stroke-width="1.3" stroke-dasharray="2 4"/>
+<path d="M647,434.0 L658,440.0 L647,446.0" fill="none" stroke="#111111" stroke-width="1.3"/>
+<line x1="683" y1="420.0" x2="683" y2="428.0" stroke="#111111" stroke-width="2"/>
+<circle cx="683" cy="418.0" r="3" fill="#111111"/>
+<rect x="665" y="428.0" width="36" height="30" rx="7" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<circle cx="676" cy="441.0" r="3.2" fill="#111111"/>
+<circle cx="690" cy="441.0" r="3.2" fill="#111111"/>
+<line x1="676" y1="451.0" x2="690" y2="451.0" stroke="#111111" stroke-width="2"/>
+<text x="683" y="478.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Agent</text>
+<text x="683" y="495.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">revises the spec</text>
+<line x1="683" y1="410.0" x2="683" y2="384.0" stroke="#111111" stroke-width="1.5" stroke-dasharray="2 4"/>
+<path d="M677,394.0 L683,383.0 L689,394.0" fill="none" stroke="#111111" stroke-width="1.3"/>
+<path d="M493,64.0 V40 H310.5 V52" fill="none" stroke="#111111" stroke-width="1.3" stroke-dasharray="2 4"/>
+<path d="M304.5,41 L310.5,52 L316.5,41" fill="none" stroke="#111111" stroke-width="1.3"/>
+<text x="401.75" y="34" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">questions to me, if unclear</text>
+<line x1="158" y1="359.0" x2="158" y2="502.0" stroke="#111111" stroke-width="1.5"/>
+<line x1="158" y1="502.0" x2="158" y2="544.0" stroke="#111111" stroke-width="1.5"/>
+<path d="M152,535.0 L158,546.0 L164,535.0" fill="none" stroke="#111111" stroke-width="1.5"/>
+<circle cx="39" cy="586.0" r="15" fill="#111111"/>
+<text x="39" y="592.0" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<rect x="68" y="546.0" width="330" height="80" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="86" y="580.0" font-size="19" font-weight="700" fill="#111111" text-anchor="start">Build</text>
+<text x="86" y="603.0" font-size="13.5" font-weight="400" fill="#555555" text-anchor="start">Build and check</text>
+<rect x="238" y="560.0" width="145" height="52" fill="url(#hatch)" stroke="#111111" stroke-width="1.2"/>
+<rect x="252" y="573.0" width="117" height="26" fill="#ffffff"/>
+<text x="310.5" y="591.0" font-size="15" font-weight="700" fill="#111111" text-anchor="middle">Code</text>
+<line x1="398" y1="586.0" x2="458" y2="586.0" stroke="#111111" stroke-width="1.5" stroke-dasharray="2 4"/>
+<line x1="470" y1="572.0" x2="470" y2="600.0" stroke="#111111" stroke-width="2.4"/>
+<path d="M487,578.0 C487,590.0 470,586.0 470,598.0" fill="none" stroke="#111111" stroke-width="2.4"/>
+<circle cx="470" cy="571.0" r="4.5" fill="#ffffff" stroke="#111111" stroke-width="2.2"/>
+<circle cx="470" cy="601.0" r="4.5" fill="#ffffff" stroke="#111111" stroke-width="2.2"/>
+<circle cx="487" cy="575.0" r="4.5" fill="#ffffff" stroke="#111111" stroke-width="2.2"/>
+<text x="478" y="624.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Separate branch</text>
+<line x1="498" y1="586.0" x2="574" y2="586.0" stroke="#111111" stroke-width="1.5" stroke-dasharray="2 4"/>
+<line x1="598" y1="566.0" x2="598" y2="574.0" stroke="#111111" stroke-width="2"/>
+<circle cx="598" cy="564.0" r="3" fill="#111111"/>
+<rect x="580" y="574.0" width="36" height="30" rx="7" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<circle cx="591" cy="587.0" r="3.2" fill="#111111"/>
+<circle cx="605" cy="587.0" r="3.2" fill="#111111"/>
+<line x1="591" y1="597.0" x2="605" y2="597.0" stroke="#111111" stroke-width="2"/>
+<text x="598" y="624.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Agent</text>
+<text x="598" y="641.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">writes the code</text>
+<line x1="622" y1="586.0" x2="708" y2="586.0" stroke="#111111" stroke-width="1.5" stroke-dasharray="2 4"/>
+<circle cx="728" cy="586.0" r="17" fill="#ffffff" stroke="#1a7f37" stroke-width="3"/>
+<path d="M720,586.0 L726,592.0 L737,580.0" fill="none" stroke="#1a7f37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="728" y="624.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Tests</text>
+<text x="728" y="641.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">from the spec</text>
+<line x1="728" y1="648.0" x2="728" y2="662.0" stroke="#111111" stroke-width="1.5" stroke-dasharray="2 4"/>
+<rect x="616" y="662.0" width="228" height="92" fill="#ffffff" stroke="#111111" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="730.0" y="682.0" font-size="13" font-weight="700" fill="#555555" text-anchor="middle">4 review agents</text>
+<rect x="623.0" y="693.0" width="100" height="26" rx="13" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="673.0" y="711.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Code</text>
+<rect x="737.0" y="693.0" width="100" height="26" rx="13" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="787.0" y="711.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Security</text>
+<rect x="623.0" y="723.0" width="100" height="26" rx="13" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="673.0" y="741.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Look</text>
+<rect x="737.0" y="723.0" width="100" height="26" rx="13" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="787.0" y="741.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Ease of use</text>
+<path d="M616,708.0 H598 V652.0" fill="none" stroke="#111111" stroke-width="1.3" stroke-dasharray="2 4"/>
+<path d="M592,661.0 L598,650.0 L604,661.0" fill="none" stroke="#111111" stroke-width="1.3"/>
+<text x="588" y="704.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="end">problems go</text>
+<text x="588" y="720.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="end">back to the agent</text>
+<line x1="158" y1="626.0" x2="158" y2="743.0" stroke="#111111" stroke-width="1.5"/>
+<path d="M152,734.0 L158,745.0 L164,734.0" fill="none" stroke="#111111" stroke-width="1.5"/>
+<rect x="68.0" y="745.0" width="180" height="26" rx="13" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="158" y="763.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Tests + reviews pass</text>
+<line x1="158" y1="771.0" x2="158" y2="809.0" stroke="#111111" stroke-width="1.5"/>
+<path d="M152,800.0 L158,811.0 L164,800.0" fill="none" stroke="#111111" stroke-width="1.5"/>
+<circle cx="39" cy="851.0" r="15" fill="#111111"/>
+<text x="39" y="857.0" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<rect x="68" y="811.0" width="330" height="80" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="86" y="845.0" font-size="19" font-weight="700" fill="#111111" text-anchor="start">Decide</text>
+<text x="86" y="868.0" font-size="13.5" font-weight="400" fill="#555555" text-anchor="start">Human merge gate</text>
+<rect x="238" y="825.0" width="145" height="52" fill="url(#hatch)" stroke="#111111" stroke-width="1.2"/>
+<rect x="252" y="838.0" width="117" height="26" fill="#ffffff"/>
+<text x="310.5" y="856.0" font-size="15" font-weight="700" fill="#111111" text-anchor="middle">Pull request</text>
+<line x1="398" y1="851.0" x2="471" y2="851.0" stroke="#111111" stroke-width="1.5" stroke-dasharray="2 4"/>
+<circle cx="484" cy="838.0" r="4.5" fill="#ffffff" stroke="#8250df" stroke-width="2.4"/>
+<circle cx="484" cy="864.0" r="4.5" fill="#ffffff" stroke="#8250df" stroke-width="2.4"/>
+<line x1="484" y1="843.0" x2="484" y2="859.0" stroke="#8250df" stroke-width="2.4"/>
+<circle cx="503" cy="864.0" r="4.5" fill="#ffffff" stroke="#8250df" stroke-width="2.4"/>
+<path d="M503,859.0 V843.0 Q503,838.0 498,838.0 H492" fill="none" stroke="#8250df" stroke-width="2.4"/>
+<path d="M495,834.0 L491,838.0 L495,842.0" fill="none" stroke="#8250df" stroke-width="2.4"/>
+<text x="493" y="889.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Pull request</text>
+<text x="493" y="906.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">asks to merge into main</text>
+<line x1="515" y1="851.0" x2="605" y2="851.0" stroke="#111111" stroke-width="1.5" stroke-dasharray="2 4"/>
+<circle cx="623" cy="843.0" r="8" fill="#ffffff" stroke="#111111" stroke-width="2.2"/>
+<path d="M608,868.0 C608,854.0 638,854.0 638,868.0 Z" fill="#ffffff" stroke="#111111" stroke-width="2.2"/>
+<text x="623" y="889.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Me</text>
+<line x1="641" y1="851.0" x2="693" y2="851.0" stroke="#111111" stroke-width="1.5" stroke-dasharray="2 4"/>
+<line x1="671" y1="851.0" x2="671" y2="885.0" stroke="#111111" stroke-width="1.5" stroke-dasharray="2 4"/>
+<line x1="671" y1="885.0" x2="693" y2="885.0" stroke="#111111" stroke-width="1.5" stroke-dasharray="2 4"/>
+<rect x="695.0" y="838.0" width="96" height="26" rx="13" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="743" y="856.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Merge</text>
+<rect x="695.0" y="872.0" width="96" height="26" rx="13" fill="#ffffff" stroke="#111111" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="743" y="890.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Send back</text>
+<path d="M791,885.0 H886 V542.0 H598 V556.0" fill="none" stroke="#111111" stroke-width="1.3" stroke-dasharray="2 4"/>
+<path d="M592,546.0 L598,557.0 L604,546.0" fill="none" stroke="#111111" stroke-width="1.3"/>
+<text x="762.0" y="535.0" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">my note goes back to the agent</text>
+<line x1="158" y1="891.0" x2="158" y2="933.0" stroke="#111111" stroke-width="1.5"/>
+<path d="M152,924.0 L158,935.0 L164,924.0" fill="none" stroke="#111111" stroke-width="1.5"/>
+<circle cx="39" cy="975.0" r="15" fill="#111111"/>
+<text x="39" y="981.0" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<rect x="68" y="935.0" width="330" height="80" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="86" y="969.0" font-size="19" font-weight="700" fill="#111111" text-anchor="start">Learn</text>
+<text x="86" y="992.0" font-size="13.5" font-weight="400" fill="#555555" text-anchor="start">Feedback loop</text>
+<rect x="238" y="949.0" width="145" height="52" fill="url(#hatch)" stroke="#111111" stroke-width="1.2"/>
+<rect x="252" y="962.0" width="117" height="26" fill="#ffffff"/>
+<text x="310.5" y="980.0" font-size="15" font-weight="700" fill="#111111" text-anchor="middle">Job log</text>
+<line x1="398" y1="975.0" x2="473" y2="975.0" stroke="#111111" stroke-width="1.5" stroke-dasharray="2 4"/>
+<path d="M476.0,953.0 H500.0 L510.0,963.0 V997.0 H476.0 Z" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
+<path d="M500.0,953.0 V963.0 H510.0" fill="none" stroke="#111111" stroke-width="1.6"/>
+<line x1="483.0" y1="970.0" x2="503.0" y2="970.0" stroke="#8a7a2a" stroke-width="1.3"/>
+<line x1="483.0" y1="977.0" x2="503.0" y2="977.0" stroke="#8a7a2a" stroke-width="1.3"/>
+<line x1="483.0" y1="984.0" x2="503.0" y2="984.0" stroke="#8a7a2a" stroke-width="1.3"/>
+<text x="493" y="1017.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Every job logged</text>
+<line x1="513" y1="975.0" x2="623" y2="975.0" stroke="#111111" stroke-width="1.5" stroke-dasharray="2 4"/>
+<line x1="626" y1="991.0" x2="660" y2="991.0" stroke="#111111" stroke-width="2"/>
+<rect x="628" y="979.0" width="6" height="12" fill="#ffffff" stroke="#111111" stroke-width="1.4"/>
+<rect x="636" y="965.0" width="6" height="26" fill="#ffb3b3" stroke="#111111" stroke-width="1.4"/>
+<rect x="644" y="983.0" width="6" height="8" fill="#ffffff" stroke="#111111" stroke-width="1.4"/>
+<rect x="652" y="973.0" width="6" height="18" fill="#ffffff" stroke="#111111" stroke-width="1.4"/>
+<text x="643" y="1017.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Where it got stuck</text>
+<line x1="663" y1="975.0" x2="773" y2="975.0" stroke="#111111" stroke-width="1.5" stroke-dasharray="2 4"/>
+<g transform="rotate(-45 793 975.0)">
+<rect x="789.5" y="971.0" width="7" height="24" rx="3" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<path d="M783,957.0 A11,11 0 1 0 803,957.0 L798,963.0 L798,955.0 L788,955.0 L788,963.0 Z" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+</g>
+<text x="793" y="1017.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="middle">Fix the setup</text>
+</svg>
