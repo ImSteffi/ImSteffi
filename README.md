@@ -1,6 +1,6 @@
 # Steven Kristjan Rekand
 
-Software engineer. Thymos OÜ - software company.
+Software engineer. BMS, PLC and automation.
 
 ## How I work
 
@@ -21,7 +21,7 @@ Watches theatre ticket sites and helps buy tickets. Steps that need a person (ca
 Private, personal project.
 
 ### Build and review setup for my repos
-The flow above, used in 3 of my repos. So far 39 jobs, 37 merged pull requests.
+The flow above, used in 4 of my repos. So far 40 jobs, 37 merged pull requests.
 Private repos. Early design of a next version: [ImSteffi/foundry](https://github.com/ImSteffi/foundry).
 
 ### Sales emails for a client
