@@ -1,6 +1,6 @@
 # Steven Kristjan Rekand
 
-Software engineer. BMS, PLC automation.
+Software engineer. PLC automation.
 
 ## How I work
 
